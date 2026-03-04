@@ -1,0 +1,5 @@
+{
+  "name": "IELTS Writing Exam System",
+  "description": "A comprehensive platform for managing IELTS writing mocks with real-time exam interfaces, teacher marking dashboards, and automated band score calculation.",
+  "requestFramePermissions": []
+}
